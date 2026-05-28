@@ -5,7 +5,7 @@ edition = "2021"
 authors = ["MohammadHossein Soltani"]
 description = "A lightweight Rust library for random Persian words across fun categories"
 license = "MIT"
-repository = "https://github.com/soltanegharb/word_lists"
+repository = "https://github.com/MohammadHosseinSoltani/word_lists"
 readme = "README.md"
 
 [dependencies]
