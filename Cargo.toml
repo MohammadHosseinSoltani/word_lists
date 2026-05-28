@@ -1,0 +1,21 @@
+[package]
+name = "word_lists"
+version = "1.2.0"
+edition = "2021"
+authors = ["MohammadHossein Soltani"]
+description = "A lightweight Rust library for random Persian words across fun categories"
+license = "MIT"
+repository = "https://github.com/soltanegharb/word_lists"
+readme = "README.md"
+
+[dependencies]
+rand = "0.8"
+thiserror = "1"
+log = "0.4"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "performance"
+harness = false
